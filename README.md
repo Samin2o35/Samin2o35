@@ -2,7 +2,7 @@
 
 **Gameplay Systems Programmer** — I build the systems *under* the games: the engines, algorithms, and architecture, not just the surface.
 
-Over the past [3] years I've shipped ~26 commercial mobile & HTML5 games and playable ads, working across Cocos Creator, Unity, Construct 3, and Unreal — recreating and building gameplay under tight file-size and performance constraints.
+Over the past few years I've shipped ~26 commercial mobile & HTML5 games and playable ads, working across Cocos Creator, Unity, Construct 3, and Unreal — recreating and building gameplay under tight file-size and performance constraints.
 
 **What I care about:** gameplay systems & architecture · game feel · algorithms (match-3, pathfinding, state machines) · rapid prototyping.
 
