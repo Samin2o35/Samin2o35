@@ -1,24 +1,24 @@
-### Hi, I'm Samin 👋
+# Hi, I'm Samin 👋
 
-**Gameplay Systems Programmer** — I build the systems *under* the games: the engines, algorithms, and architecture, not just the surface.
+**Gameplay systems programmer.** I write the rules and logic behind games: match-3 boards, pathfinding, state machines and physics.
 
-Over the past few years I've shipped ~30 commercial mobile & HTML5 games and playable ads, working across Cocos Creator, Unity, Construct 3, and Unreal — recreating and building gameplay under tight file-size and performance constraints.
+At Revo Interactive I've shipped 40+ HTML5 playable ads for games like Two Dots, FarmVille, Zynga Poker and Monster Legends. Each one has to load fast and stay under strict file-size limits. Before that I made games in Unity, Unreal and Construct 3.
 
-**What I care about:** gameplay systems & architecture · game feel · rapid prototyping.
+**What I like working on:** gameplay systems, game feel and quick prototypes.
 
-🔭 **Building right now** — extracting systems I've shipped in production into clean, open-source repos:
+🔭 **Working on now:** turning systems I've shipped into open-source repos:
 
-- a TypeScript **Match-3 engine** (cascade resolver + solver for hints & deadlock detection)
-- a generic **Hierarchical State Machine** (async transitions, undo/redo)
-- a **Grid Algorithms** library (BFS pathfinding, connect-the-dots, sliding-puzzle)
+- a TypeScript **Match-3 engine**, with a solver that finds hints and spots when no moves are left
+- a reusable **State Machine** with undo and redo
+- a **Grid Algorithms** library: BFS pathfinding, connect-the-dots and sliding puzzles
 
-🌱 **Currently learning** — engine architecture, real-time networking, and computer graphics (heading into a games master's).
+🌱 **Learning:** engine architecture, real-time networking and graphics, ahead of a master's in game development.
 
 🛠️ **Tech:** TypeScript · JavaScript · C# · Cocos Creator · Unity · Construct 3 · Unreal (Blueprints)
 
-🎮 **Play my work:** [itch.io](https://samin2o35.itch.io/)
+🎮 **Play my games:** [itch.io](https://samin2o35.itch.io) · **Portfolio:** [samin2o35.github.io](https://samin2o35.github.io)
 
-🔗 **Connect:** [LinkedIn](https://www.linkedin.com/in/samin-mohammed-b411ba233/) · saminmohammed65@gmail.com
+🔗 **Contact:** [LinkedIn](https://www.linkedin.com/in/samin-mohammed-b411ba233/) · saminmohammed65@gmail.com
 
 
 
