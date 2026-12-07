@@ -6,11 +6,10 @@ At Revo Interactive I've shipped 40+ HTML5 playable ads for games like Two Dots,
 
 **What I like working on:** gameplay systems, game feel and quick prototypes.
 
-🔭 **Working on now:** turning systems I've shipped into open-source repos:
+🔭 **Working on now:**
 
-- a TypeScript **Match-3 engine**, with a solver that finds hints and spots when no moves are left
-- a reusable **State Machine** with undo and redo
-- a **Grid Algorithms** library: BFS pathfinding, connect-the-dots and sliding puzzles
+- updates for my three games on itch.io: **Hands of Fate**, **FaceDrop** and **Hungry Bar**
+- turning some of my playable ads into full games, with new art in place of the client art
 
 🌱 **Learning:** engine architecture, real-time networking and graphics, ahead of a master's in game development.
 
@@ -19,8 +18,6 @@ At Revo Interactive I've shipped 40+ HTML5 playable ads for games like Two Dots,
 🎮 **Play my games:** [itch.io](https://samin2o35.itch.io) · **Portfolio:** [samin2o35.github.io](https://samin2o35.github.io)
 
 🔗 **Contact:** [LinkedIn](https://www.linkedin.com/in/samin-mohammed-b411ba233/) · saminmohammed65@gmail.com
-
-
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?logo=c-sharp&logoColor=white)
